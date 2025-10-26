@@ -1,0 +1,27 @@
+# MLX Web Server - Python Standard Library Only
+# No external dependencies required
+#
+# Python Version: 3.8+
+# This project uses only Python standard library modules:
+# - http.server (HTTPServer, BaseHTTPRequestHandler)
+# - json
+# - urllib.request, urllib.error
+# - datetime
+# - logging
+# - sys
+# - argparse
+# - typing
+# - unittest (for testing)
+# - unittest.mock (for testing)
+# - io (for testing)
+# - os
+#
+# To set up the project:
+# 1. Create virtual environment: python3 -m venv .venv
+# 2. Activate: source .venv/bin/activate
+# 3. No packages to install - only standard library required
+# 4. Run: python server.py
+#
+# Development/Testing:
+# - Unit tests: python -m unittest tests.test_server -v
+# - Code check: python -m compileall . -q
